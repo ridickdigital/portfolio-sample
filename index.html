@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridwan's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="navlinks">
+                <div class="logo">
+                    <img loading="eager" src="/images/scalecraft.png" alt="logo" />
+                </div>
+                <ul>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <img loading="eager" src="/images/menu.png" alt="" class="hamburger" onclick="showSidebar()"
+                    id="hamburger" />
+            </div>
+        </nav>
+
+        <div class="side-bar" id="side-bar">
+            <div class="cancel-cont">
+                <div></div>
+                <ion-icon name="close-outline" id="cancel" onclick="hideSidebar()"></ion-icon>
+            </div>
+            <ul>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <img loading="eager" src="/images/Rectangle-left.svg" alt=""
+            style="width: 50px; position: absolute; top: 20%; left: 5%;" />
+
+        <img loading="eager" src="/images/Ellipse-left.svg" alt=""
+            style="width: 50px; position: absolute; top: 25%; left: 7%;" />
+
+
+        <img loading="eager" src="/images/Rectangle center.svg" alt=""
+            style="width: 40px; position: absolute; top: 23%; left: 50%;" />
+        <img loading="eager" src="/images/Ellipse center.svg" alt=""
+            style="width: 20px; position: absolute; top: 25%; left: 51%;" />
+
+        <div class="hero-section">
+            <h2>I’m Ridwan.<br />
+                Glad to see you!</h2>
+            <p>I’m a software developer! I can help you build a product, feature or website. Look through some of my
+                work and experience! If you like what you see and have a project you need coded, don’t hesitate to
+                contact me.</p>
+            <h6>LET’S CONNECT</h6>
+            <div class="social-icons">
+                <a href="https://x.com/Ridicktech" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com/ridickdigitals/" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/ridwan-kolapo" target="_blank"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/ridickdigital" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="sect-1" id="portfolio">
+            <div class="image-container">
+                <img loading="eager" src="/images/snapshoot Portfolio.png" alt="project-1" />
+            </div>
+            <div class="text-container">
+                <h2>Tonic</h2>
+                <div class="work-desc">
+                    <h6>CANOPY</h6>
+                    <ul>
+                        <li>Back End Dev</li>
+                        <li>2015</li>
+                    </ul>
+                </div>
+
+                <p>A daily selection of privately personalized reads; no accounts or sign-ups required.</p>
+                <div class="skills-container">
+                    <div class="skills">
+                        <p>html</p>
+                    </div>
+                    <div class="skills">
+                        <p>css</p>
+                    </div>
+                    <div class="skills">
+                        <p>javascript</p>
+                    </div>
+                </div>
+
+                <button class="project-btn">See Project</button>
+            </div>
+        </section>
+
+        <section class="sect-1 sect-2">
+            <div class="text-container">
+                <h2>Multi-Post Stories</h2>
+                <div class="work-desc">
+                    <h6>FACEBOOK</h6>
+                    <ul>
+                        <li>Full Stack Dev</li>
+                        <li>2015</li>
+                    </ul>
+                </div>
+
+                <p>Experimental content creation feature that allows users to add to an existing story over the course
+                    of a day without spamming their friends.</p>
+                <div class="skills-container">
+                    <div class="skills">
+                        <p>html</p>
+                    </div>
+                    <div class="skills">
+                        <p>Ruby on rails</p>
+                    </div>
+                    <div class="skills">
+                        <p>css</p>
+                    </div>
+                    <div class="skills">
+                        <p>javascript</p>
+                    </div>
+                </div>
+
+                <button class="project-btn">See Project</button>
+            </div>
+            <div class="image-container">
+                <img loading="eager" src="/images/snapshoot Portfolio2.png" alt="project-2" />
+            </div>
+        </section>
+
+        <section class="sect-1">
+            <div class="image-container">
+                <img loading="eager" src="/images/snapshoot Portfolio3.png" alt="project-3" />
+            </div>
+            <div class="text-container">
+                <h2>Facebook 360</h2>
+                <div class="work-desc">
+                    <h6>FACEBOOK</h6>
+                    <ul>
+                        <li>Full Stack Dev</li>
+                        <li>2015</li>
+                    </ul>
+                </div>
+
+                <p>Exploring the future of media in Facebook's first Virtual Reality app; a place to discover and enjoy
+                    360 photos and videos on Gear VR.</p>
+                <div class="skills-container">
+                    <div class="skills">
+                        <p>html</p>
+                    </div>
+                    <div class="skills">
+                        <p>Ruby on rails</p>
+                    </div>
+                    <div class="skills">
+                        <p>css</p>
+                    </div>
+                    <div class="skills">
+                        <p>javascript</p>
+                    </div>
+                </div>
+
+                <button class="project-btn">See Project</button>
+            </div>
+        </section>
+
+        <section class="sect-1 sect-2">
+            <div class="text-container">
+                <h2>Uber Navigation</h2>
+                <div class="work-desc">
+                    <h6>Uber</h6>
+                    <ul>
+                        <li>Lead Developer</li>
+                        <li>2018</li>
+                    </ul>
+                </div>
+
+                <p>A smart assistant to make driving more safe, efficient, and fun by unlocking your most expensive
+                    computer: your car.</p>
+                <div class="skills-container">
+                    <div class="skills">
+                        <p>html</p>
+                    </div>
+                    <div class="skills">
+                        <p>Ruby on rails</p>
+                    </div>
+                    <div class="skills">
+                        <p>css</p>
+                    </div>
+                    <div class="skills">
+                        <p>javascript</p>
+                    </div>
+                </div>
+
+                <button class="project-btn">See Project</button>
+            </div>
+            <div class="image-container">
+                <img loading="eager" src="/images/snapshoot Portfolio4.png" alt="project-2" />
+            </div>
+        </section>
+    </main>
+    <section class="about" id="about">
+        <div class="column">
+            <div class="column-1">
+                <h2>About Myself</h2>
+                <p>Hello I’m a software developer! I can help you build a product , feature or website Look through some
+                    of my work and experience! If you like what you see and have a project you need coded, don’t
+                    hesitate to contact me.</p>
+                <h6>LET’S CONNECT</h6>
+                <div class="social-icons">
+                    <a href="https://x.com/Ridicktech" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/ridickdigitals/" target="_blank"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/ridwan-kolapo" target="_blank"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/ridickdigital" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <button>Get my resume</button>
+            </div>
+
+            <div class="column-2">
+                <div class="dropdown-container">
+                    <div class="dropdown">
+                        <h6>Languages</h6>
+                        <ion-icon name="chevron-down-outline" id="dropup"></ion-icon>
+                        <ion-icon name="chevron-forward-outline" id="dropdown"></ion-icon>
+                    </div>
+                    <div class="frame-container">
+                        <div class="frame">
+                            <img loading="eager" src="/images/Ellipse 1.svg" alt="javascript-logo" />
+                            <p>Javascript</p>
+                        </div>
+                        <div class="frame">
+                            <img loading="eager" src="/images/Ellipse 1 (1).svg" alt="html5-logo" />
+                            <p>HTML</p>
+                        </div>
+                        <div class="frame">
+                            <img loading="eager" src="/images/Ellipse 1 (2).svg" alt="css-logo" />
+                            <p>CSS</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dropdown-container">
+                    <div class="dropdown">
+                        <h6>Frameworks</h6>
+                        <ion-icon name="chevron-forward-outline"></ion-icon>
+                    </div>
+                    <hr />
+                </div>
+
+                <div class="dropdown-container">
+                    <div class="dropdown">
+                        <h6>Skills</h6>
+                        <ion-icon name="chevron-forward-outline"></ion-icon>
+                    </div>
+                    <hr />
+                </div>
+            </div>
+        </div>
+
+        <div class="sect-3" id="contact">
+            <div class="contact">
+                <h2>Contact me</h2>
+                <p>If you have an application you are interested in developing, a feature that you need built or a
+                    project that needs coding. I’d love to help with it!</p>
+
+                <h3 id="success-message">Form saved successfully to local storage!</h3>
+                <form id="form">
+                    <label>
+                        <input type="text" placeholder="Fullname" name="fullname" id="fullname" />
+                    </label>
+                    <p id="error"></p>
+                    <label>
+                        <input type="email" placeholder="loremipsum@gmail.com" name="email" id="email" />
+                    </label>
+                    <label>
+                        <textarea id="message" name="message" rows="8" cols="42"
+                            placeholder="Write your message here..."></textarea>
+                    </label>
+                    <button type="submit" id="timedBtn">Get in touch</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
